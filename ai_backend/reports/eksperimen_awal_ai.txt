@@ -1,0 +1,31 @@
+﻿EKSPERIMEN AWAL KLASIFIKASI GAMBAR
+
+Dataset: 31 gambar
+Kategori: Fotografi, Ilustrasi, Tipografi
+Training: 18 gambar
+Validation: 6 gambar
+Testing: 7 gambar
+Random state: 42
+
+SVM:
+Akurasi test: 85.71%
+Confusion matrix:
+2 0 1
+0 2 0
+0 0 2
+
+CNN ResNet18:
+Epoch 1 validation: 66.67%
+Epoch 2 validation: 66.67%
+Epoch 3 validation: 66.67%
+Akurasi test: 57.14%
+Confusion matrix:
+1 1 1
+0 1 1
+0 0 2
+
+CATATAN:
+Hasil merupakan eksperimen teknis awal.
+Pembagian data belum independen berdasarkan sumber.
+Belum dapat digunakan sebagai hasil evaluasi final.
+Model hasil eksperimen belum disimpan.

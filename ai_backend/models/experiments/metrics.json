@@ -1,0 +1,123 @@
+{
+  "evaluation_mode": "pilot",
+  "experimental_only": true,
+  "generalization_to_new_sources_validated": false,
+  "group_disjoint": false,
+  "classes": [
+    "Fotografi",
+    "Ilustrasi",
+    "Tipografi"
+  ],
+  "seed": 42,
+  "manifest": "C:\\dev\\dapp-tiket-expo\\ai_backend\\data\\manifest_GROUP_CANDIDATE_31.csv",
+  "train_size": 18,
+  "validation_size": 6,
+  "test_size": 7,
+  "class_counts": {
+    "train": {
+      "Fotografi": 6,
+      "Ilustrasi": 6,
+      "Tipografi": 6
+    },
+    "validation": {
+      "Fotografi": 2,
+      "Ilustrasi": 2,
+      "Tipografi": 2
+    },
+    "test": {
+      "Fotografi": 3,
+      "Ilustrasi": 2,
+      "Tipografi": 2
+    }
+  },
+  "split_files": {
+    "train": [
+      "Tipografi/Coal-wpa.jpg",
+      "Tipografi/WPA_Art_Project_poster_American_Design_exhibit_1941.jpg",
+      "Fotografi/13.jpeg",
+      "Ilustrasi/Pencil_drawing_of_a_women.jpg",
+      "Tipografi/WPA_Pneumonia_Poster.jpg",
+      "Ilustrasi/Wikimania_2024_doves_illustration.png",
+      "Ilustrasi/Botanical_illustration_of_Babaluschkas.png",
+      "Fotografi/1.jpeg",
+      "Fotografi/51.jpeg",
+      "Tipografi/Work_pays_America!_LCCN98518682.jpg",
+      "Ilustrasi/Orange_illustration.jpg",
+      "Tipografi/WPA-USA-Sign.jpg",
+      "Tipografi/Salut_au_monde_WPA_poster.jpg",
+      "Fotografi/WhatsApp Image 2026-11-25 at 00.01.12.jpeg",
+      "Ilustrasi/John_Tenniel_-_Illustration_from_The_Nursery_Alice_1890_-_c03757_07.png",
+      "Ilustrasi/Human_Hand_Drawing.jpg",
+      "Fotografi/WhatsApp Image 2026-11-25 at 00.03.55.jpeg",
+      "Fotografi/12.jpeg"
+    ],
+    "validation": [
+      "Tipografi/WPA_WBBM_poster.jpg",
+      "Ilustrasi/Illustration_drawing.jpg",
+      "Fotografi/5.jpeg",
+      "Ilustrasi/Sharpie_Drawing_(computer_edited)_-_Attoss.png",
+      "Fotografi/7.jpeg",
+      "Tipografi/100_Water_Colors_WPA_Art_Project_poster_1940.jpg"
+    ],
+    "test": [
+      "Fotografi/2.jpeg",
+      "Tipografi/Censored_WPA_poster.jpg",
+      "Ilustrasi/Sharpie_Drawing_(computer_edited)_-_Bellingbol.png",
+      "Fotografi/131.jpeg",
+      "Tipografi/September_WPA_poster.jpg",
+      "Ilustrasi/Wikimania_2024_Janosik_illustration_(red_background).png",
+      "Fotografi/6.jpeg"
+    ]
+  },
+  "cnn_pretrained": true,
+  "cnn_best_validation_accuracy": 0.8333333333333334,
+  "cnn": {
+    "accuracy": 0.8571428571428571,
+    "precision_macro": 0.8888888888888888,
+    "recall_macro": 0.8333333333333334,
+    "macro_f1": 0.8222222222222223,
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "svm": {
+    "accuracy": 0.8571428571428571,
+    "precision_macro": 0.8888888888888888,
+    "recall_macro": 0.8888888888888888,
+    "macro_f1": 0.8666666666666667,
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "svm_training_seconds": 0.5502195000008214,
+  "svm_test_feature_extraction_and_inference_seconds": 0.29224819999944884,
+  "warning": "Pilot: possible source leakage, small test set, NOT a final research result."
+}

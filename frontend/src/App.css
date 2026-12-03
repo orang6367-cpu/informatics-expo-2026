@@ -1,0 +1,246 @@
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f4f7fb;
+  color: #17243b;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: #102b50;
+  color: white;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  background: #38a8ff;
+  color: #072443;
+  font-weight: 800;
+  padding: 13px 10px;
+  border-radius: 12px;
+}
+
+.brand strong {
+  display: block;
+  font-size: 17px;
+}
+
+.brand small {
+  display: block;
+  font-size: 12px;
+  margin-top: 3px;
+  opacity: 0.7;
+}
+
+.wallet-button {
+  border: 1px solid #77b8ff;
+  background: #1d66b3;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+  background: white;
+  border-bottom: 1px solid #e3e9f2;
+}
+
+.navigation button {
+  border: none;
+  background: transparent;
+  padding: 11px 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #4d6079;
+  font-weight: 600;
+}
+
+.navigation button.active {
+  background: #e7f1ff;
+  color: #125cba;
+}
+
+.content {
+  width: min(1120px, 90%);
+  margin: 35px auto;
+  flex: 1;
+}
+
+.hero {
+  background: linear-gradient(135deg, #102b50, #1767bf);
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+  padding: 85px 25px;
+}
+
+.eyebrow {
+  display: inline-block;
+  background: #ffffff25;
+  padding: 9px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  margin: 22px 0;
+  line-height: 1.15;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  opacity: 0.9;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primary,
+.secondary {
+  border: none;
+  padding: 13px 23px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary {
+  background: #44b6ff;
+  color: #08294b;
+}
+
+.secondary {
+  background: white;
+  color: #125cba;
+}
+
+.subtitle {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card,
+.empty-card {
+  background: white;
+  border: 1px solid #e3e9f2;
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.card p,
+.empty-card p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.status {
+  display: inline-block;
+  margin-top: 14px;
+  background: #eef3f9;
+  color: #516782;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.empty-card {
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.empty-icon {
+  font-size: 48px;
+}
+
+.network-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  background: white;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.network-info button {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #1767bf;
+  color: white;
+  cursor: pointer;
+}
+
+.message {
+  padding: 12px 16px;
+  background: #e6f0ff;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.footer {
+  background: #102b50;
+  color: white;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  font-size: 13px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}

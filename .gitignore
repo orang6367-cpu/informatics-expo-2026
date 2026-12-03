@@ -1,0 +1,31 @@
+
+# File rahasia
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Dependensi
+node_modules/
+.venv/
+venv/
+__pycache__/
+
+# Hasil build dan cache
+dist/
+build/
+coverage/
+.cache/
+.pytest_cache/
+*.log
+
+# Arsip dan backup
+*.zip
+*.rar
+*.7z
+
+# Berkas sementara
+.DS_Store
+Thumbs.db

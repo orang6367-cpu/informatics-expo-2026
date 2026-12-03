@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e9edf2;color:#092958;font-family:Arial,Helvetica,sans-serif}
+.figma-site{width:100%;padding:16px 12px 20px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.figma-stage{position:relative;width:min(1440px,100%);box-shadow:0 14px 46px #17305224;background:#fff;aspect-ratio:1440/1000;overflow:hidden}
+.figma-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;user-select:none;-webkit-user-drag:none}
+.figma-hotspot{position:absolute;z-index:2;cursor:pointer;background:transparent;border:0;padding:0;color:transparent;box-shadow:none;appearance:none;-webkit-appearance:none;-webkit-tap-highlight-color:transparent}
+.figma-hotspot:hover,.figma-hotspot:active{background:transparent;box-shadow:none;border:0}
+.figma-hotspot:focus{outline:none}.figma-hotspot:focus-visible{outline:2px solid #22a3fa;outline-offset:-2px;border-radius:5px}
+.figma-input{position:absolute;z-index:3;border:0;background:transparent;color:#14386b;font-size:clamp(5px,1vw,14px);padding:0 1.1%;outline:0;border-radius:5px;font-family:inherit}
+.figma-input.filled{background:#fff}
+.figma-input:focus-visible{box-shadow:inset 0 0 0 2px #216dba;background:#fff}
+.figma-toast{position:absolute;left:22%;bottom:2%;width:73%;background:#fffdf0;z-index:10;border:1px solid #e5bf6d;padding:12px 15px;box-shadow:0 4px 20px #142b4c33;border-radius:10px;color:#14345c;font-size:clamp(9px,1.1vw,15px);display:flex;gap:16px;align-items:center;justify-content:space-between}
+.figma-toast button{background:transparent;border:0;font-size:22px;color:inherit;cursor:pointer}
+.figma-loading{position:absolute;inset:0;background:#ffffffc9;z-index:9;display:grid;place-items:center;color:#0a3268;font-size:20px;font-weight:bold}
+.figma-caption{max-width:1400px;color:#556a83;margin:0;font-size:12px;line-height:1.5;text-align:center}
+.figma-caption kbd{background:#fff;padding:2px 5px;border:1px solid #ced4da;border-radius:4px}
+@media(max-width:700px){.figma-site{padding:4px;align-items:flex-start;overflow-x:auto}.figma-stage{min-width:900px}.figma-caption{font-size:11px;padding:0 10px}.figma-toast{left:18%;width:78%;padding:5px;font-size:9px}.figma-input{font-size:6px}}
